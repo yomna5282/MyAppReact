@@ -28,3 +28,13 @@ docker run -d --name mongodb --network mern-network mongo 7. Configuration de Do
 Nous avons créé le fichier docker-compose.yml à la racine du projet Ce fichier définit trois services mongodb : base de données , server : Backend and client : Frontend 8. Vérification et lancement :
 Pour vérifier les conteneurs on a utilise la cmd docker ps -a
 Enfin on a lancer docker compose avec docker compose up --build
+
+10. Liens
+
+### Projet GitHub
+https://github.com/yomna5282/MyAppReact
+
+### Images Docker Hub
+
+- Backend : https://hub.docker.com/r/yomnaaah/mern-server
+- Frontend : https://hub.docker.com/r/yomnaaah/mern-client
